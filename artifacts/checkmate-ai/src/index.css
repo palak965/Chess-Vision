@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -67,13 +67,12 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* Base Light Mode - Not primary but provided for completeness */
 :root {
-  --button-outline: rgba(0,0,0, .10);
-  --badge-outline: rgba(0,0,0, .05);
+  --button-outline: rgba(0,0,0,.10);
+  --badge-outline: rgba(0,0,0,.05);
   --opaque-button-border-intensity: -8;
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
+  --elevate-1: rgba(0,0,0,.03);
+  --elevate-2: rgba(0,0,0,.08);
 
   --background: 0 0% 100%;
   --foreground: 240 10% 3.9%;
@@ -92,7 +91,6 @@
   --popover: 0 0% 100%;
   --popover-foreground: 240 10% 3.9%;
   --popover-border: 240 5.9% 90%;
-  
   --primary: 190 100% 50%;
   --primary-foreground: 240 10% 3.9%;
   --secondary: 240 4.8% 95.9%;
@@ -101,24 +99,19 @@
   --muted-foreground: 240 3.8% 46.1%;
   --accent: 240 4.8% 95.9%;
   --accent-foreground: 240 5.9% 10%;
-  
   --destructive: 349 100% 59%;
   --destructive-foreground: 0 0% 98%;
-  
   --input: 240 5.9% 90%;
   --ring: 190 100% 50%;
-  
   --chart-1: 190 100% 50%;
   --chart-2: 349 100% 59%;
   --chart-3: 43 100% 50%;
   --chart-4: 152 100% 50%;
   --chart-5: 280 100% 60%;
-
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
   --app-font-mono: Menlo, monospace;
-  --radius: 0.5rem;
-  
+  --radius: 0.75rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.05);
   --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.05);
   --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.05), 0px 1px 2px -1px hsl(0 0% 0% / 0.05);
@@ -146,86 +139,180 @@
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
-/* PRIMARY DARK MODE - Checkmate AI Vibe */
+/* ============================================
+   DARK MODE — Checkmate AI Premium Theme
+   ============================================ */
 .dark {
-  --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
+  --button-outline: rgba(255,255,255,.10);
+  --badge-outline: rgba(255,255,255,.05);
   --opaque-button-border-intensity: 9;
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-1: rgba(255,255,255,.04);
+  --elevate-2: rgba(255,255,255,.09);
 
-  /* Deep dark navy background */
-  --background: 240 20% 5%;
-  --foreground: 0 0% 98%;
-  
-  --border: 240 20% 15%;
-  --card: 240 20% 8%;
-  --card-foreground: 0 0% 98%;
-  --card-border: 240 20% 18%;
-  
-  --sidebar: 240 20% 6%;
-  --sidebar-foreground: 240 4.8% 95.9%;
-  --sidebar-border: 240 20% 15%;
+  --background: 232 25% 5%;
+  --foreground: 210 40% 96%;
+
+  --border: 232 20% 14%;
+  --card: 232 22% 8%;
+  --card-foreground: 210 40% 96%;
+  --card-border: 232 20% 16%;
+
+  --sidebar: 232 22% 6%;
+  --sidebar-foreground: 210 40% 90%;
+  --sidebar-border: 232 20% 14%;
   --sidebar-primary: 190 100% 50%;
-  --sidebar-primary-foreground: 0 0% 98%;
-  --sidebar-accent: 240 20% 15%;
-  --sidebar-accent-foreground: 0 0% 98%;
+  --sidebar-primary-foreground: 232 25% 5%;
+  --sidebar-accent: 232 20% 14%;
+  --sidebar-accent-foreground: 210 40% 90%;
   --sidebar-ring: 190 100% 50%;
-  
-  --popover: 240 20% 8%;
-  --popover-foreground: 0 0% 98%;
-  --popover-border: 240 20% 15%;
-  
-  /* Electric Cyan / Teal */
+
+  --popover: 232 22% 8%;
+  --popover-foreground: 210 40% 96%;
+  --popover-border: 232 20% 16%;
+
   --primary: 190 100% 50%;
-  --primary-foreground: 240 20% 5%;
-  
-  --secondary: 240 20% 15%;
-  --secondary-foreground: 0 0% 98%;
-  
-  --muted: 240 20% 12%;
-  --muted-foreground: 240 5% 64.9%;
-  
-  --accent: 240 20% 15%;
-  --accent-foreground: 0 0% 98%;
-  
-  /* Neon Red / Crimson */
+  --primary-foreground: 232 25% 5%;
+
+  --secondary: 232 20% 14%;
+  --secondary-foreground: 210 40% 96%;
+
+  --muted: 232 20% 12%;
+  --muted-foreground: 220 15% 50%;
+
+  --accent: 232 20% 16%;
+  --accent-foreground: 210 40% 96%;
+
   --destructive: 349 100% 59%;
   --destructive-foreground: 0 0% 98%;
-  
-  --input: 240 20% 15%;
+
+  --input: 232 20% 16%;
   --ring: 190 100% 50%;
-  
+
   --chart-1: 190 100% 50%;
   --chart-2: 349 100% 59%;
   --chart-3: 43 100% 50%;
   --chart-4: 152 100% 50%;
   --chart-5: 280 100% 60%;
 
-  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.5);
-  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.5);
+  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.6);
+  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.6);
   --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 1px 2px -1px hsl(0 0% 0% / 0.5);
   --shadow: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 1px 2px -1px hsl(0 0% 0% / 0.5);
-  --shadow-md: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 2px 4px -1px hsl(0 0% 0% / 0.5);
-  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 4px 6px -1px hsl(0 0% 0% / 0.5);
-  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 8px 10px -1px hsl(0 0% 0% / 0.5);
-  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.5);
+  --shadow-md: 0px 4px 8px 0px hsl(0 0% 0% / 0.4), 0px 2px 4px -1px hsl(0 0% 0% / 0.4);
+  --shadow-lg: 0px 8px 16px 0px hsl(0 0% 0% / 0.4), 0px 4px 6px -1px hsl(0 0% 0% / 0.4);
+  --shadow-xl: 0px 16px 32px 0px hsl(0 0% 0% / 0.4), 0px 8px 10px -1px hsl(0 0% 0% / 0.4);
+  --shadow-2xl: 0px 24px 48px 0px hsl(0 0% 0% / 0.5);
 }
 
 @layer base {
   * {
     @apply border-border;
   }
-
   body {
     @apply font-sans antialiased bg-background text-foreground;
+    font-feature-settings: "cv02","cv03","cv04","cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 }
 
+/* ============================================
+   KEYFRAME ANIMATIONS
+   ============================================ */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scanline {
+  0% { top: -4px; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+@keyframes radar-ring {
+  0% { transform: scale(0.6); opacity: 0.8; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+@keyframes float-up {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes border-glow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.6; }
+  70% { transform: scale(1.4); opacity: 0; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+@keyframes grid-move {
+  0% { background-position: 0 0; }
+  100% { background-position: 40px 40px; }
+}
+
+@keyframes aurora {
+  0%, 100% { opacity: 0.15; transform: scale(1) translateX(0); }
+  33% { opacity: 0.25; transform: scale(1.05) translateX(-2%); }
+  66% { opacity: 0.2; transform: scale(0.98) translateX(2%); }
+}
+
+@keyframes count-up {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes step-in {
+  0% { opacity: 0; transform: translateX(-12px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes card-reveal {
+  0% { opacity: 0; transform: translateY(16px) scale(0.98); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes danger-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 45, 85, 0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(255, 45, 85, 0); }
+}
+
+@keyframes cyber-spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes cyber-spin-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  92% { opacity: 1; }
+  93% { opacity: 0.4; }
+  94% { opacity: 1; }
+  96% { opacity: 0.6; }
+  97% { opacity: 1; }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
 @layer utilities {
-  input[type="search"]::-webkit-search-cancel-button {
-    @apply hidden;
-  }
+  input[type="search"]::-webkit-search-cancel-button { @apply hidden; }
 
   [contenteditable][data-placeholder]:empty::before {
     content: attr(data-placeholder);
@@ -246,13 +333,8 @@
     z-index: -1;
   }
 
-  .toggle-elevate.toggle-elevated::before {
-    background-color: var(--elevate-2);
-  }
-
-  .border.toggle-elevate::before {
-    inset: -1px;
-  }
+  .toggle-elevate.toggle-elevated::before { background-color: var(--elevate-2); }
+  .border.toggle-elevate::before { inset: -1px; }
 
   .hover-elevate:not(.no-default-hover-elevate),
   .active-elevate:not(.no-default-active-elevate),
@@ -291,47 +373,166 @@
   .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
     inset: -1px;
   }
-  
-  /* Custom Animations */
-  .glow-effect {
-    box-shadow: 0 0 15px 2px rgba(0, 212, 255, 0.4);
-  }
-  .glow-effect-danger {
-    box-shadow: 0 0 20px 5px rgba(255, 45, 85, 0.4);
-  }
+
+  /* ---- Premium Glass Card ---- */
   .glass-card {
-    background: rgba(20, 20, 30, 0.6);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(14, 17, 28, 0.72);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.07);
   }
+
+  .glass-card-bright {
+    background: rgba(22, 28, 46, 0.8);
+    backdrop-filter: blur(24px) saturate(200%);
+    -webkit-backdrop-filter: blur(24px) saturate(200%);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+  }
+
+  /* ---- Cyber Grid ---- */
   .cyber-grid {
-    background-image: linear-gradient(rgba(0, 212, 255, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(0, 212, 255, 0.05) 1px, transparent 1px);
-    background-size: 30px 30px;
+    background-image:
+      linear-gradient(rgba(0, 212, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 212, 255, 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    animation: grid-move 8s linear infinite;
   }
-  
-  @keyframes scanline {
-    0% { transform: translateY(-100%); }
-    50% { transform: translateY(100%); }
-    100% { transform: translateY(-100%); }
+
+  /* ---- Glow Utilities ---- */
+  .glow-cyan {
+    box-shadow:
+      0 0 20px 4px rgba(0, 212, 255, 0.25),
+      0 0 60px 10px rgba(0, 212, 255, 0.10),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
   }
+
+  .glow-red {
+    box-shadow:
+      0 0 20px 4px rgba(255, 45, 85, 0.3),
+      0 0 60px 12px rgba(255, 45, 85, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+
+  .glow-green {
+    box-shadow:
+      0 0 20px 4px rgba(0, 255, 136, 0.25),
+      0 0 60px 10px rgba(0, 255, 136, 0.10),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+
+  /* ---- Text Gradient ---- */
+  .text-gradient-cyan {
+    background: linear-gradient(135deg, #00d4ff 0%, #00a8d0 50%, #7dd3fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-danger {
+    background: linear-gradient(135deg, #ff2d55 0%, #ff6b80 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ---- Shimmer Button ---- */
+  .shimmer-btn {
+    position: relative;
+    overflow: hidden;
+  }
+  .shimmer-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      105deg,
+      transparent 40%,
+      rgba(255,255,255,0.18) 50%,
+      transparent 60%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2.4s ease-in-out infinite;
+  }
+
+  /* ---- Animated Border ---- */
+  .border-glow-animate {
+    animation: border-glow 2s ease-in-out infinite;
+  }
+
+  /* ---- Scanline Animation ---- */
   .animate-scanline {
-    animation: scanline 2s linear infinite;
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, rgba(0,212,255,0.9), transparent);
+    box-shadow: 0 0 12px 2px rgba(0,212,255,0.6);
+    animation: scanline 2s ease-in-out infinite;
   }
-  
-  @keyframes radar-pulse {
-    0% { transform: scale(0.5); opacity: 1; }
-    100% { transform: scale(2); opacity: 0; }
+
+  /* ---- Radar Ring ---- */
+  .animate-radar-ring {
+    animation: radar-ring 2s ease-out infinite;
   }
-  .animate-radar-pulse {
-    animation: radar-pulse 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+
+  /* ---- Float ---- */
+  .animate-float {
+    animation: float-up 3s ease-in-out infinite;
   }
-  
-  @keyframes marquee {
-    0% { transform: translateX(0%); }
-    100% { transform: translateX(-50%); }
-  }
+
+  /* ---- Marquee ---- */
   .animate-marquee {
-    animation: marquee 30s linear infinite;
+    animation: marquee 40s linear infinite;
+  }
+
+  /* ---- Danger pulse ---- */
+  .animate-danger-pulse {
+    animation: danger-pulse 2s ease-in-out infinite;
+  }
+
+  /* ---- Flicker ---- */
+  .animate-flicker {
+    animation: flicker 6s ease-in-out infinite;
+  }
+
+  /* ---- Aurora BG ---- */
+  .aurora-blob {
+    animation: aurora 8s ease-in-out infinite;
+  }
+
+  /* ---- Cyber spin ---- */
+  .animate-cyber-slow {
+    animation: cyber-spin-slow 6s linear infinite;
+  }
+  .animate-cyber-reverse {
+    animation: cyber-spin-reverse 4s linear infinite;
+  }
+
+  /* ---- Card reveal ---- */
+  .animate-card-reveal {
+    animation: card-reveal 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  /* ---- Step in ---- */
+  .animate-step-in {
+    animation: step-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  /* ---- Premium gradient borders ---- */
+  .gradient-border {
+    position: relative;
+    background: hsl(var(--card));
+  }
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(0,212,255,0.3) 0%, rgba(0,212,255,0.05) 50%, rgba(0,212,255,0.15) 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
   }
 }

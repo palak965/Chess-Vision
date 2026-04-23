@@ -1,0 +1,63 @@
+Build a highly creative, modern, and visually stunning web application based on the attached PRD titled "Checkmate AI – Forensic Fraud-Defense Ecosystem".
+
+This should NOT look like a basic student project. It should feel like a real startup product (like Razorpay / Cred / Apple-level UI).
+
+🔥 CORE GOAL:
+Create a sleek, interactive fraud detection platform with strong UX, animations, and storytelling.
+
+🎨 DESIGN STYLE:
+- Dark theme with neon accents (cybersecurity vibe)
+- Glassmorphism + smooth gradients
+- Micro-interactions and hover effects
+- Animated transitions between sections
+- Clean typography (modern fonts like Inter or Poppins)
+
+🧠 KEY PAGES TO BUILD:
+
+1. Home (Hero Experience)
+- Large input box (paste message or upload image)
+- “Checkmate” button with glowing animation
+- Tagline + strong headline
+- Moving “Sentinel Live Scam Ticker” at bottom
+
+2. Diagnostic Result Page
+- Animated Trust Score (0–100) with circular gauge
+- Color-coded result (Green = Safe, Red = Scam)
+- Forensic Reasons list (dynamic bullet points)
+- 3-Step Action Plan cards
+
+3. Golden Hour Emergency Portal
+- Floating "Call 1930" emergency button (very prominent)
+- Step-by-step checklist UI (card-based)
+- Urgency indicators (pulsing animations)
+
+4. Sentinel Dashboard
+- Auto-scrolling feed of trending scams
+- Cards with categories (UPI, Jobs, KYC, etc.)
+- Real-time feel using mock dynamic data
+
+⚙️ FEATURES:
+- Simulate AI fraud detection using predefined logic (no real backend needed)
+- Accept both text input and image upload (image can just show preview)
+- Generate fake but realistic trust scores and reasons
+- Smooth navigation (single-page app preferred)
+
+✨ EXTRA WOW FACTORS (IMPORTANT FOR TOP 10):
+- Add loading animation: "Scanning for fraud patterns..."
+- Add sound effect or subtle vibration animation on result
+- Add glow effect when scam is detected
+- Add progress animation for trust score
+- Add futuristic UI elements (like scanning lines, radar effect)
+
+📱 RESPONSIVE:
+- Must work perfectly on mobile + desktop
+
+🚫 IMPORTANT:
+- Do NOT make it plain or boring
+- Avoid basic bootstrap templates
+- Focus on creativity, animations, and product feel
+
+🎯 OUTPUT:
+A complete working frontend web app deployed on Replit with clean structure and beautiful UI.
+
+Make it look like a real cybersecurity startup product ready for investors.

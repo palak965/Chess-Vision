@@ -26,6 +26,12 @@ if (!basePath) {
   );
 }
 
+// Strip trailing slash for proxy key matching, e.g. "/checkmate-ai"
+const baseStripped = basePath.replace(/\/$/, "");
+
+// API server internal port — defaults to 8080 (set API_PORT env var to override)
+const apiPort = process.env.API_PORT ?? "8080";
+
 export default defineConfig({
   base: basePath,
   plugins: [
@@ -65,6 +71,14 @@ export default defineConfig({
     allowedHosts: true,
     fs: {
       strict: true,
+    },
+    proxy: {
+      [`${baseStripped}/api`]: {
+        target: `http://localhost:${apiPort}`,
+        changeOrigin: true,
+        rewrite: (reqPath) =>
+          reqPath.replace(new RegExp(`^${baseStripped}/api`), "/api"),
+      },
     },
   },
   preview: {

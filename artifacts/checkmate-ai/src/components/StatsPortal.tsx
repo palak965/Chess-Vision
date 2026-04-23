@@ -5,9 +5,9 @@ import {
   ShieldAlert, Shield, FileText, Lock, Building2, RefreshCw
 } from "lucide-react";
 
-const API_BASE = import.meta.env.DEV
-  ? "http://localhost:8080/api"
-  : "/api-server/api";
+// Requests go through the Vite dev-server proxy → api-server
+// BASE_URL = "/checkmate-ai/" → "/checkmate-ai/api" is proxied to localhost:8080/api
+const API_BASE = `${import.meta.env.BASE_URL}api`;
 
 interface Stats {
   reports: {

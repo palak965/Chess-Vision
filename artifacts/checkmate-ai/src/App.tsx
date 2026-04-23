@@ -1,10 +1,11 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Shield, Activity, AlertOctagon, ScanLine } from "lucide-react";
+import { Shield, Activity, AlertOctagon, ScanLine, BarChart2 } from "lucide-react";
 import { Home } from "@/pages/Home";
 import { ScanResult } from "@/pages/ScanResult";
 import { GoldenHour } from "@/pages/GoldenHour";
 import { Sentinel } from "@/pages/Sentinel";
+import { StatsPortal } from "@/components/StatsPortal";
 
 type View = "home" | "scan" | "emergency" | "sentinel";
 
@@ -15,8 +16,9 @@ const page = {
 };
 
 export default function App() {
-  const [view, setView]       = useState<View>("home");
+  const [view, setView]         = useState<View>("home");
   const [scanData, setScanData] = useState<{ text: string; hasImage: boolean } | null>(null);
+  const [statsOpen, setStatsOpen] = useState(false);
 
   const go = (v: View) => {
     setView(v);
@@ -54,6 +56,23 @@ export default function App() {
             <NavBtn active={view === "home" || view === "scan"} onClick={() => go("home")}      icon={ScanLine}     label="Scanner"   testId="nav-scanner" />
             <NavBtn active={view === "sentinel"}                 onClick={() => go("sentinel")}  icon={Activity}     label="Live Feed" testId="nav-sentinel" />
             <NavBtn active={view === "emergency"}                onClick={() => go("emergency")} icon={AlertOctagon} label="Emergency" danger testId="nav-emergency" />
+
+            {/* Stats portal trigger */}
+            <div className="ml-1 pl-1 border-l border-[#E5E7EB]">
+              <motion.button
+                onClick={() => setStatsOpen((o) => !o)}
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-semibold transition-all duration-150 border ${
+                  statsOpen
+                    ? "bg-blue-600 text-white border-blue-700 shadow-sm shadow-blue-200"
+                    : "text-[#64748B] hover:text-[#0F172A] hover:bg-[#F1F5F9] border-transparent"
+                }`}
+                whileTap={{ scale: 0.95 }}
+                data-testid="btn-stats-portal"
+              >
+                <BarChart2 className="w-3.5 h-3.5" />
+                <span className="hidden sm:inline">Dashboard</span>
+              </motion.button>
+            </div>
           </nav>
         </div>
       </header>
@@ -88,6 +107,9 @@ export default function App() {
           )}
         </AnimatePresence>
       </main>
+
+      {/* ── Stats Portal overlay ── */}
+      <StatsPortal open={statsOpen} onClose={() => setStatsOpen(false)} />
     </div>
   );
 }
